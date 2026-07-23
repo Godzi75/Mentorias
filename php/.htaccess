@@ -1,0 +1,22 @@
+RewriteEngine On
+RewriteBase /Mentorias/php/
+
+RewriteRule ^usuario/?$ api.php?resource=usuario [QSA,L]
+RewriteRule ^usuario/([0-9]+)/?$ api.php?resource=usuario&id=$1 [QSA,L]
+
+
+RewriteRule ^mentoria/?$ api.php?resource=mentoria [QSA,L]
+RewriteRule ^mentoria/([0-9]+)/?$ api.php?resource=mentoria&id=$1 [QSA,L]
+
+RewriteRule ^alumno/?$ api.php?resource=alumno [QSA,L]
+RewriteRule ^alumno/([0-9]+)/?$ api.php?resource=alumno&id=$1 [QSA,L]
+
+RewriteRule ^docente/?$ api.php?resource=docente [QSA,L]
+RewriteRule ^docente/([0-9]+)/?$ api.php?resource=docente&id=$1 [QSA,L]
+
+RewriteRule ^cita/?$ api.php?resource=cita [QSA,L]
+RewriteRule ^cita/([0-9]+)/?$ api.php?resource=cita&id=$1 [QSA,L]
+
+
+
+RewriteRule ^login/?$ api.php?resource=login [QSA,L]
